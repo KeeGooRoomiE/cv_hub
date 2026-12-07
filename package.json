@@ -25,7 +25,7 @@
     "ajv-formats": "^3.0.1",
     "astro": "^7.4.13",
     "docx": "^9.16.0",
-    "unpdf": "^1.8.1",
+    "unpdf": "^2.2.3",
     "yaml": "^2.9.0"
   },
   "devDependencies": {
