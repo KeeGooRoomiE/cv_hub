@@ -20,11 +20,11 @@
     "build": "npm run cv:build && npm run resume:generate && npm run resume:pdf && astro build && npm run og:generate"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.6",
+    "@astrojs/sitemap": "^3.7.7",
     "ajv": "^8.20.0",
     "ajv-formats": "^3.0.1",
     "astro": "^7.4.14",
-    "docx": "^9.16.0",
+    "docx": "^9.16.2",
     "unpdf": "^2.2.3",
     "yaml": "^2.9.0"
   },
