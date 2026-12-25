@@ -89,6 +89,16 @@ skills:
 
 experience:
 
+  - company: Autoscan
+    role: System Administrator
+    period: Apr 2026 — Present
+    description:
+      - Administered vehicle telematics systems and diagnosed data transmission issues from onboard devices.
+      - Built and configured internal services. Developed a knowledge base from scratch and set up password managers, VPNs, IPAM, and Grafana monitoring.
+      - Developed and maintained integrations between internal systems, clients' 1C systems, and external services.
+      - Configured and maintained office infrastructure, including routers, switches, printers, and other peripherals.
+      - Conducted technical audits and recommended improvements to infrastructure configuration and operations.
+
   - company: InfoScale
     role: DevOps Engineer
     period: Dec 2024 — Jan 2026
